@@ -1,0 +1,71 @@
+// Default Bootstrap All css
+@import "../main";
+
+// Components
+// @import "../components/cmn-inner-hero.scss";
+
+
+// 404 page:
+.not-found-hero {
+    min-height: 600px;
+
+    .round-close {
+        align-items: center;
+        background-color: rgba(255, 255, 255, 0.18);
+        border-radius: 100%;
+        height: 270px;
+        width: 270px;
+
+        img {
+            display: block;
+            max-width: 60px;
+        }
+    }
+}
+
+// Cms page:
+.cms-head {
+    background: $secondary-color;
+    padding-top: 160px;
+    padding-bottom: 50px;
+    position: relative;
+
+    @include media-breakpoint-down(lg) {
+        padding-top: 140px;
+        padding-bottom: 40px;
+    }
+    .div-img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+    }
+
+    &::after {
+        background: linear-gradient(180deg, rgba(2, 38, 49, 0.0001) 0%, #022631 100%);
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 2;
+    }
+    .container {
+        z-index: 3;
+        position: relative;
+    }
+
+}
+.cms-content{
+    padding: 90px 0;
+    @include media-breakpoint-down(lg){
+        padding: 60px 0;
+    }
+}

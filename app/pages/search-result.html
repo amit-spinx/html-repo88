@@ -1,0 +1,127 @@
+{% extends "layout.html" %} {% block style %}
+<link rel="stylesheet" href="css/search-result.css" media="all" />
+{% endblock %} {% block content %} {{nav.active('')}}
+<main role="main">
+  <section class="attorneys-hero">
+    <img style="background-image: url(img/search-banner.webp)" alt="Search Banner" src="img/0.gif" class="div-img" height="494" width="1440">
+    <div class="container position-relative z-3">
+      <div class="row align-items-center">
+        <div class="col-12 text-white text-16">
+          <div class="practice-detail-desc">
+            <h2>Results for “technology”</h2>
+            <span class="d-block text-18 result-count" id="recount">636 results found</span>
+            <div class=" d-flex flex-wrap">
+              <div class="search form-group mb-0 position-relative">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search by Keyword…"
+                />
+                <input type="submit" id="btnSearch" />
+              </div>
+              <div class="cmn-select" id="searchIn">
+                <select>
+                  <option value=""></option>
+                  <option value="searchAll">All</option>
+                  <option value="searchAttorneys">Attorneys</option>
+                  <option value="searchPracticeArea">Practice Areas</option>
+                  <option value="searchNewsEvents">News and Events</option>
+                  <option value="searchPublications">Publications</option>
+                  <option value="searchAttorneys">Attorneys</option>
+                  <option value="searchPracticeArea">Practice Areas</option>
+                  <option value="searchNewsEvents">News and Events</option>
+                  <option value="searchPublications">Publications</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="search-list">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 col-xl-8 mx-auto no-match text-14">
+          <img src="img/no-match.svg" alt="no result image" height="32" width="32" />
+          <h3>No Match Found</h3>
+          <p>Try modifying your search criteria or trying different keywords.</p>
+        </div>
+        <div class="col-lg-10 col-xl-8 mx-auto">
+          <ul class="w-100 list-unstyled text-16 mb-0">
+            <li>
+              <span class="d-block date">January 01, 2014</span>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">The Promises and Perils of 6G Technology</a>
+              <p>6G is different. While historical advances in the cellular communication standards have changed the way consumers use their mobile devices, the legal ramifications of those advances have largely been cabined to the telecommunications industry.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/publications/the-promises-and-perils-of-6g-technology/</a></p>
+            </li>
+            <li>
+              <span class="d-block date">July 01, 2021</span>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">Congress Close to Boosting the U.S. Green Technology Sector</a>
+              <p>On June 8, 2021, the Senate passed the U.S. Innovation and Competition Act (“USICA”), an expansive, $250 billion bill, aimed at maintaining America’s position as a global science, technology, and manufacturing leader. Organized into seven divisions, the bill seeks to bolster U.S. manufacturing capacity of critical electronic goods, like semiconductors, and stimulate domestic innovation in several key emerging technology areas.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/publications/congress-close-to-boosting-the-u-s-green-technology-sector/</a></p>
+            </li>
+            <li>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">Brazil: Strategies and Trends on Intellectual Property Technology Law Litigation</a>
+              <p>Please join Licks Attorneys and Quinn Emanuel Urquhart & Sullivan, LLP for a seminar entitled:</p>
+              <p>BRAZIL: Strategies and Trends on Intellectual Property Technology Law Litigation The roadmap for staying out of trouble and for doing high-tech business in Brazil</p>
+                <p>Two unique opportunities to learn and debate with top-notch professionals. A MUST-ATTEND event for companies aiming at the fast-growing Brazilian market.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/news-events/event-brazil-strategies-and-trends-on-intellectual-property-technology-law-litigation/</a></p>
+            </li>
+            <li>
+              <span class="d-block date">March 01, 2014</span>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">Article: Are Courtroom Technology Costs Reasonably Necessary To The Conduct Of Litigation In California Courts?</a>
+              <p>As the use of courtroom presentation technology becomes more and more commonplace, courts have had commensurate struggles with assessing its necessity and awarding costs accordingly. A notable issue regarding the scope of recoverable costs arose in Bender v. Los Angeles, 217 Cal. App. 4th 968 (2013). In Bender, the Second District Court of Appeal in California affirmed an award of costs of approximately $24,000 for “courtroom presentations.” In so holding, the court revised its interpretation of California statutes providing for recovery of costs, and at the same time, offered a possible new calculus for litigants approaching trial strategy.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/publications/article-march-2014-are-courtroom-technology-costs-reasonably-necessary-to-the-conduct-of-litigation-in-california-courts/</a></p>
+            </li>
+            <li>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">Quinn Emanuel Presents Defending Technology: How Innovative Companies Choose Legal Representation For Their Most Important Cases</a>
+              <p>Join us for a candid discussion with in-house counsel from some of the top technology companies about selecting outside counsel and the attributes they value most in their lawyers. Recent bet-the-company litigation including Waymo v. Uber and Qualcomm v. Apple will be discussed by insiders who participated in the cases. In addition, industry titans and technology disruptors will compare their insights and strategies for selecting the best litigators to protect their most valuable assets – their innovative products and intellectual property.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/news-events/quinn-emanuel-presents-defending-technology-how-innovative-companies-choose-legal-representation-for-their-most-important-cases/</a></p>
+            </li>
+            <li>
+              <span class="d-block date">February 21, 2019</span>
+              <a class="h3 mb-3 stretched-link" href="javascript:;">Key Takeaways from Cognizant Technology’s Improbable Receipt of a Declination from DOJ</a>
+              <p>Last week, in what marked the first FCPA enforcement action of 2019, a federal grand jury in New Jersey returned an indictment against two former high-level executives-the president and chief legal officer-of Cognizant Technology Solutions Corporation, a New Jersey-headquartered information technology service provider.</p>
+              <p><a href="javascript:;">https://www.quinnemanuel.com/the-firm/publications/key-takeaways-from-cognizant-technology-s-improbable-receipt-of-a-declination-from-d/</a></p>
+            </li>
+          </ul>
+          <div class="pagination mt-0">
+            <nav aria-label="Page navigation example" class="w-100">
+              <ul class="pagination"> 
+                <li class="prev">
+                  <a class="page-link" href="#"
+                    ><img
+                      alt=""
+                      height=""
+                      width=""
+                      src="img/left-arrow.svg"
+                      class="svg"
+                    />Prev</a
+                  >
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="next">
+                  <a class="page-link" href="#"
+                    >Next<img
+                      alt=""
+                      height=""
+                      width=""
+                      src="img/right-arrow.svg"
+                      class="svg"
+                  /></a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+{% endblock %} {% block script %}
+<script defer src="js/search-result.min.js"></script>
+{% endblock %}
